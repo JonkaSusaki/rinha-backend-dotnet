@@ -1,0 +1,8 @@
+version: "3.8"
+
+services:
+  api1:
+    build: ./API
+    ports:
+      - "8080:5000"
+    restart: always
